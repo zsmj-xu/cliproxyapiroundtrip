@@ -1,0 +1,3 @@
+base_url: "http://localhost:8317/v0/management"
+token: "xakxak"
+export_dir: "./exports"
